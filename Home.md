@@ -5,3 +5,5 @@ Welcome to the strive wiki!
 
 ## What is Strive?
 
+**Project Name:** Strive
+l
