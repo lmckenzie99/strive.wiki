@@ -8,7 +8,7 @@ Welcome to the strive wiki!
 * [**Metrics**](Metrics)
 * [**UX Flow**](UX-Flow)
 
-## What is Strive?
+### What is Strive?
 
 **Project Name:** Strive  
 **Goals:**  
