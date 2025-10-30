@@ -14,11 +14,11 @@ Measures how satisfied the user is with the project.
 
 ### Metrics Collection 
 
-• NPS: Collected via survey that asks how likely the user is to recommend the app to others on a scale of 1-10 shows to users who have logged in 5 times.
+• **NPS:** Collected via survey that asks how likely the user is to recommend the app to others on a scale of 1-10 shows to users who have logged in 5 times.
 
 • % of positive vs negative reviews: Calculating the ratio between how many users are leaving positive reviews in comparison to negative reviews. 
 
-• CSAT: Collected via reviews from users about their satisfaction
+• **CSAT:** Collected via reviews from users about their satisfaction
 
 ## Engagement
 
