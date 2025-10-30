@@ -31,6 +31,3 @@ Strive combines expense tracking and habit tracking into one seamless experience
 **Frontend:** Dart / Flutter, FlutterFlow  
 **Backend:** Firebase, Firestore  
 **Other Tools:** Google Analytics, Firebase Authentication, GitHub for version control
-
-
-### Main features:
