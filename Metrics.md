@@ -2,7 +2,7 @@
 
 The HEART framework is a set of metrics designed to measure user experience (UX) and the overall success of a product. Introduced by Google, it provides structure and clarity for evaluating both qualitative and quantitative aspects of product usage. The framework focuses on five key areas: Happiness, Engagement, Adoption, Retention, and Task Success.
 
-## Happiness
+# Happiness
 
 Measures how satisfied the user is with the project.
 
@@ -20,7 +20,7 @@ Measures how satisfied the user is with the project.
 
 • **CSAT:** Collected via reviews from users about their satisfaction
 
-## Engagement
+# Engagement
 
 Measures user's retention and how frequent they interact with the product
 
@@ -38,7 +38,7 @@ Measures user's retention and how frequent they interact with the product
 
 • Average total number of habits tracked for each user
 
-## Adoption
+# Adoption
 
 Tracks how many new users start using the product or specific features.
 
@@ -57,7 +57,7 @@ onboarding
 
 • Users number of habits and amount of new users
 
-## Retention
+# Retention
 
 Measures how well the product keeps users over time.
 
@@ -81,7 +81,7 @@ Measures how well the product keeps users over time.
 
 • Streak maintenance (users maintaining 7+ day streaks)
 
-## Task Success
+# Task Success
 
 Measures how well users are able to complete tasks and achieve their goals.
 
