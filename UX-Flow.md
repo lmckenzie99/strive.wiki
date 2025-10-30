@@ -5,6 +5,7 @@ The purpose of UX Flow is to show a clear and structured outline of how users in
 ## Wireframes
 
 The layout of strive application:
+<img width="2000" height="1300" alt="UX Flow All Screens" src="https://github.com/user-attachments/assets/e9527500-912a-4f62-a5b1-d1938555aaab" />
 
 ## App Screens
 
