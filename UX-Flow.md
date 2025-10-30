@@ -6,7 +6,24 @@ The purpose of UX Flow is to show a clear and structured outline of how users in
 
 The layout of strive application:
 
-
-
 ## App Screens
+
+**Sign Up Screen:**
+
+**Login Screen:**
+
+**Throbber Screen:**
+
+**Profile Screen:**
+
+**Summary Screen:**
+
+**Detailed Analysis Screen:**
+
+**NPS Screen:**
+
+**Guidance Screen:**
+
+**Trend Analysis Screen:**
+
 ## App Screen Flowchart
