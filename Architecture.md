@@ -4,8 +4,25 @@
 This document provides an overview of the architecture of the Strive app, showing and explaining both the frontend and backend aspects. It highlights the structure, major components, libraries, and tools used to ensure the app delivers a user friendly experience. Additionally, it explains how these components interact with each other.
 
 ## Architecture Diagram
+
+Future diagram goes here
+
 ## Frontend Architecture
+
+The frontend of the Strive is built using FLutterflow, a visual development tool that simplifies the coding process in Datrt by usng modulars and widgets. This architecture is designed for easy scalability and collaboration among developers.
+
 ### Major Components
+
+**Pages** - the pages show each different screen within the application, which is built out using the widgets and components provided within Flutterflow.
+
+**Button Widgets** - Button Widgets are most common within the app, used for navigation among screens and submission of test fields.
+
+**Textfield Widgets** - Textfields widgets are used within the app to allow users to type and submit forms, including login information.
+
+**Dropdown
+
+**UI Design**
+
 ### Libraries and Tools
 ### Interaction with Backend
 ## Backend Architecture
