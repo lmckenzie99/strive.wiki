@@ -22,11 +22,16 @@ The frontend of the Strive is built using FLutterflow, a visual development tool
 
 **Textfield Widgets** - Textfields widgets are used within the app to allow users to type and submit forms, including login information.
 
-**Dropdown
+**Dropdown Widget** - Used within the app to allow users to select a timeframe to analyze, between three options
 
 **UI Design**
 
 ### Libraries and Tools
+
+- *Flutterflow:* Used for the UX / backend connection of the apps between widgets
+
+- *Figma:* Used for UI design of the app, along with building basic wireframe
+
 ### Interaction with Backend
 ## Backend Architecture
 ### Key Components
