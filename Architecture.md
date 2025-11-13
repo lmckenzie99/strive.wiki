@@ -28,9 +28,9 @@ The frontend of the Strive is built using FLutterflow, a visual development tool
 
 ### Libraries and Tools
 
-- *Flutterflow:* Used for the UX / backend connection of the apps between widgets
+- **Flutterflow:** Used for the UX / backend connection of the apps between widgets
 
-- *Figma:* Used for UI design of the app, along with building basic wireframe
+- **Figma:** Used for UI design of the app, along with building basic wireframe
 
 ### Interaction with Backend
 ## Backend Architecture
