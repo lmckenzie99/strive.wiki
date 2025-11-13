@@ -7,6 +7,8 @@ This document provides an overview of the architecture of the Strive app, showin
 
 Future diagram goes here
 
+<img width="1467" height="800" alt="Screenshot 2025-11-13 at 11 01 57 AM" src="https://github.com/user-attachments/assets/146e545d-3a76-402a-be38-63456b80e696" />
+
 ## Frontend Architecture
 
 The frontend of the Strive is built using FLutterflow, a visual development tool that simplifies the coding process in Datrt by usng modulars and widgets. This architecture is designed for easy scalability and collaboration among developers.
