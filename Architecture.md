@@ -7,7 +7,7 @@ This document provides an overview of the architecture of the Strive app, showin
 
 Future diagram goes here
 
-<img width="1248" height="837" alt="Screenshot 2025-11-13 at 11 39 20 AM" src="https://github.com/user-attachments/assets/7395b174-68d7-4015-bdc5-23ab4686499d" />
+<img width="1400" height="837" alt="Screenshot 2025-11-13 at 11 39 20 AM" src="https://github.com/user-attachments/assets/7395b174-68d7-4015-bdc5-23ab4686499d" />
 
 
 ## Frontend Architecture
