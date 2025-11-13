@@ -33,7 +33,13 @@ The frontend of the Strive is built using FLutterflow, a visual development tool
 - **Figma:** Used for UI design of the app, along with building basic wireframe
 
 ### Interaction with Backend
+
+The frontend interacts with backend through user "authentication during the creation and storage of login information. Also, it interacts with the API GET calls for both plaid and gemini API, where graph, account information, and AI suggestions will be returned.
+
 ## Backend Architecture
+
+Most key functionalities within the backend architecture comes from firebase, which automatically collects app metrics and performs user authentication.
+
 ### Key Components
 ### User Authentication
 ### Firebase Analytics
