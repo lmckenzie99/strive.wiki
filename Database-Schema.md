@@ -6,5 +6,13 @@ Explain the structure of the firebase database used in the app.
 
 
 ## Collections and Documents
+
+### users
+
+### greetingsForAIPrompt
+
+### npsMetric
+
+
 ## Fields and Datatypes
 ## JSON Schema
