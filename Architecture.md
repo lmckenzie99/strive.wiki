@@ -50,9 +50,9 @@ The backend of Strive is built using Firebase services, providing secure user au
 
 ### Libraries and Tools
 
-**Firebase SDK**: Used for authentication and database operations. 
-**Plaid SDK**: Used for secure bank connections and transaction retrieval. 
-**Google Gemini API**: Used for AI-driven financial insights and recommendations. 
+- **Firebase SDK**: Used for authentication and database operations. 
+- **Plaid SDK**: Used for secure bank connections and transaction retrieval. 
+- **Google Gemini API**: Used for AI-driven financial insights and recommendations. 
 
 ### Interaction with Frontend
 
