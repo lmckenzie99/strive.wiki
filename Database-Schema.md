@@ -37,4 +37,5 @@ Explain the structure of the firebase database used in the app.
 ```
 
 ## Fields and Datatypes
+
 ## JSON Schema
