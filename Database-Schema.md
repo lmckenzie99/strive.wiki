@@ -13,7 +13,6 @@ Explain the structure of the firebase database used in the app.
 {
   "created_time": "November 6, 2025 at 11:34:32 AM UTC-5",  
   "email": "uriemail@email.com",  
-  "photo_url": "image path", 
   "login_count": 2,  
   "uid": "example UID" 
 }
