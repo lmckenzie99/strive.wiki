@@ -44,7 +44,7 @@ Most key functionalities within the backend architecture comes from firebase, wh
 
 - Firebase
 
-- plaid API
+- Plaid API
 
 - Gemini API
 
