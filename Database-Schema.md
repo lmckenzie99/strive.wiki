@@ -11,7 +11,7 @@ Explain the structure of the firebase database used in the app.
 
 ### greetingsForAIPrompt
 
-### npsMetric
+### npsMetrics
 
 
 ## Fields and Datatypes
