@@ -29,6 +29,12 @@ Explain the structure of the firebase database used in the app.
 
 ### Nps Metrics
 
+```
+{
+  "npsComment": "This app is excellent and works great. "
+  "npsScore": 10
+}
+```
 
 ## Fields and Datatypes
 ## JSON Schema
