@@ -40,20 +40,20 @@ The frontend interacts with backend through user "authentication during the crea
 The backend of Strive is built using Firebase services, providing secure user authentication and data storage, along with integrations to Plaid API and Gemini API. This architecture enables real-time data synchronization and secure management of financial information.
 
 ### Major Components
-**Firebase Authentication** - Handles user registration, login, and session management using email/password authentication. Manages user credentials and authentication tokens throughout the application.  
+**Firebase Authentication** - Handles user registration, login, and session management using email/password authentication. Manages user credentials and metrics throughout the application.  
 
-**Cloud Firestore** - NoSQL database that stores user profile data, financial transactions, spending categories, habit scores, and budgeting goals. Organized in collections and documents for efficient querying.  
+**Cloud Firestore** - NoSQL database that stores user profile data, spending goals, and other user data. Organized in collections and documents for efficient querying.  
 
 **Plaid API** - Connects to users' bank accounts to retrieve transaction data and account balances. Provides real-time access to financial data for spending analysis.  
 
-**Gemini API** - Generates AI-powered personalized budgeting recommendations and financial guidance based on user spending patterns and habits.
+**Gemini API** - Generates AI-powered personalized budgeting recommendations and financial guidance based on user spending patterns and habits, will be able to give insights to the users on how altering a habit will save money in the long run.  
 
 ### Libraries and Tools
 
 - **Firebase SDK**: Used for authentication and database operations. 
-- **Plaid SDK**: Used for secure bank connections and transaction retrieval. 
+- **Plaid SDK**: Used for secure bank connections and transaction retrieval, handles account security for us along with providing sandbox accounts.  
 - **Google Gemini API**: Used for AI-driven financial insights and recommendations. 
 
 ### Interaction with Frontend
 
-The backend interacts with the frontend through Firebase Authentication for user login and session management. Cloud Firestore provides real-time data synchronization for user profiles, transactions, and spending summaries. Plaid API integration returns bank account information and transaction history to display in Detailed View and Trends screens. Gemini API processes user spending data and returns personalized budgeting tips displayed on the Guidance screen.
+The backend interacts with the frontend through Firebase Authentication for user login and session management. Cloud Firestore provides real-time data synchronization for user profiles, transactions, and spending summaries. Plaid API integration returns bank account information and transaction history to display in Detailed View and Trends screens, along with providing the AI information to analyze. Gemini API processes user spending data and returns personalized budgeting tips displayed on the Guidance screen.
