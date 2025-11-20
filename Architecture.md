@@ -41,7 +41,17 @@ The frontend interacts with backend through user "authentication during the crea
 Most key functionalities within the backend architecture comes from firebase, which automatically collects app metrics and performs user authentication.
 
 ### Key Components
+
+- Firebase
+
+- plaid API
+
+- Gemini API
+
 ### User Authentication
+
+User Authentification in Strive is handled by firebase, which sec urly stores and authenticates passwords
+
 ### Firebase Analytics
 ### Interaction with Frontend
 ## Summary  
