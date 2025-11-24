@@ -9,6 +9,8 @@ Explain the structure of the firebase database used in the app.
 
 ### Users
 
+Purpose: This collection contains documents representing different users, containing info needed to save their login and collect data.  
+Document Structure:  
 ```
 {
   "created_time": "November 6, 2025 at 11:34:32 AM UTC-5",  
