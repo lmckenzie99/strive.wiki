@@ -11,8 +11,7 @@ Diagram Here
 ### Users
 
 **Purpose**: This collection contains documents representing different users, containing info needed to save their login and collect data.  
-**Document ID**: This is the automatically generated User ID to identify the specific document for each users account.  
-**Document Structure**: Each document tracks the time it was created, user email, the number of logins to later sue for metrics, and the unique UID.  
+**Document Structure**: Each document tracks the ```created_time```, ```email```, the ```login_count``` to later use for metrics, and the unique ```uid```.  
 
 ```
 {
@@ -25,6 +24,9 @@ Diagram Here
 
 ### Greetings For AI Prompt
 
+**Purpose**: This collection contains documents for each unique greeting text to be used by our app's AI.    
+**Document Structure**: Each document tracks which greeting message it is with a unique integer ID storing it in ```greeting_number```, and the greeting message itself is saved as a string called ```greeting_text```.  
+
 ```
 {
   "greeting_number": 25
@@ -33,6 +35,9 @@ Diagram Here
 ```
 
 ### Nps Metrics
+
+**Purpose**: This collection contains documents for each collected nps metrics from the user.  
+**Document Structure**: Each document tracks the entered ```npsScore``` as an int from 1-10, and comment entered by the user, represented by ``npsScore```.  
 
 ```
 {
