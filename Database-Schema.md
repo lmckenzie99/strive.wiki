@@ -37,7 +37,7 @@ Diagram Here
 ### Nps Metrics
 
 **Purpose**: This collection contains documents for each collected nps metrics from the user.  
-**Document Structure**: Each document tracks the entered ```npsScore``` as an int from 1-10, and comment entered by the user, represented by ``npsScore```.  
+**Document Structure**: Each document tracks the entered ```npsScore``` as an int from 1-10, and comment entered by the user, represented by ```npsScore```.  
 
 ```
 {
@@ -48,6 +48,22 @@ Diagram Here
 
 ## Fields and Datatypes
 
+### Users
+**Details of Document Fields:**  
+- ```created_time```(timestamp)
+- ```email``` (string)
+- ```login_count``` (number)
+- ```uid``` (string)
 
+### npsMetrics
+**Details of Document Fields:**  
+- ```npsComment```(string)
+- ```npsScore``` (number)
+
+
+### greetingsForAIPrompt
+**Details of Document Fields:**  
+- ```greeting_number```(number)
+- ```greeting_text``` (string)
 
 ## JSON Schema
