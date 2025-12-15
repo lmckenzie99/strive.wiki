@@ -85,3 +85,126 @@ The Firestore database is used in our app as a way to authenticate users, save t
 - ```user``` (string)
 
 ## JSON Schema
+
+```json
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Firestore Database Schema",
+  "description": "Schema for app database including user authentication, metrics, AI greetings, and goals",
+  "type": "object",
+  "properties": {
+    "users": {
+      "type": "object",
+      "description": "Collection containing user documents for authentication and account information",
+      "patternProperties": {
+        "^[a-zA-Z0-9_-]+$": {
+          "type": "object",
+          "properties": {
+            "created_time": {
+              "type": "string",
+              "format": "date-time",
+              "description": "Timestamp when the user account was created"
+            },
+            "email": {
+              "type": "string",
+              "format": "email",
+              "description": "User's email address"
+            },
+            "login_count": {
+              "type": "integer",
+              "minimum": 0,
+              "description": "Number of times the user has logged in"
+            },
+            "uid": {
+              "type": "string",
+              "description": "Unique user identifier"
+            }
+          },
+          "required": ["created_time", "email", "login_count", "uid"],
+          "additionalProperties": false
+        }
+      }
+    },
+    "greetingsForAIPrompt": {
+      "type": "object",
+      "description": "Collection containing greeting messages for the Gemini API",
+      "patternProperties": {
+        "^[a-zA-Z0-9_-]+$": {
+          "type": "object",
+          "properties": {
+            "greeting_number": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Unique identifier for the greeting message"
+            },
+            "greeting_text": {
+              "type": "string",
+              "description": "The greeting message text to be used by the AI"
+            }
+          },
+          "required": ["greeting_number", "greeting_text"],
+          "additionalProperties": false
+        }
+      }
+    },
+    "npsMetrics": {
+      "type": "object",
+      "description": "Collection containing NPS (Net Promoter Score) feedback from users",
+      "patternProperties": {
+        "^[a-zA-Z0-9_-]+$": {
+          "type": "object",
+          "properties": {
+            "npsComment": {
+              "type": "string",
+              "description": "User's comment about their experience"
+            },
+            "npsScore": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 10,
+              "description": "User's NPS score rating from 1-10"
+            }
+          },
+          "required": ["npsComment", "npsScore"],
+          "additionalProperties": false
+        }
+      }
+    },
+    "goals": {
+      "type": "object",
+      "description": "Collection containing user-created goals",
+      "patternProperties": {
+        "^[a-zA-Z0-9_-]+$": {
+          "type": "object",
+          "properties": {
+            "completed": {
+              "type": "boolean",
+              "description": "Whether the goal has been completed"
+            },
+            "created": {
+              "type": "string",
+              "format": "date-time",
+              "description": "Timestamp when the goal was created"
+            },
+            "details": {
+              "type": "string",
+              "description": "Detailed description of the goal"
+            },
+            "title": {
+              "type": "string",
+              "description": "Title of the goal"
+            },
+            "user": {
+              "type": "string",
+              "description": "UID of the user who created the goal"
+            }
+          },
+          "required": ["completed", "created", "details", "title", "user"],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}
+```
