@@ -76,4 +76,12 @@ The Firestore database is used in our app as a way to authenticate users, save t
 - ```greeting_number```(number)
 - ```greeting_text``` (string)
 
+### goals
+**Details of Document Fields:**  
+- ```completed```(boolean)
+- ```created``` (timestamp)
+- ```details``` (string)
+- ```title``` (string)
+- ```user``` (string)
+
 ## JSON Schema
