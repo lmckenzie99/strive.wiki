@@ -45,4 +45,7 @@ The layout of strive application:
 
 <img width="368" height="821" alt="Screenshot 2025-11-03 at 9 49 01 AM" src="https://github.com/user-attachments/assets/2151c923-842e-4c34-a413-aacb936194e1" />
 
+**Goals Screen**  
+<img width="368" height="821" alt="Screenshot 2025-12-15 at 11 01 13 AM" src="https://github.com/user-attachments/assets/6d3935f5-5da6-4a8d-831c-147773a5abb8" />
+
 ## App Screen Flowchart
