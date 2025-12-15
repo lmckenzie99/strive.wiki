@@ -2,10 +2,6 @@
 
 The Firestore database is used in our app as a way to authenticate users, save their account information, store metrics data, and create custom greetings for the Gemini API.
 
-## Database Diagram
-
-Diagram Here
-
 ## Collections and Documents
 
 ### Users
@@ -46,6 +42,20 @@ Diagram Here
 }
 ```
 
+### Goals
+
+**Purpose**: This collection contains documents for each Goal set by users.  
+**Document Structure**: Each document tracks the goals title and details as strings, along with the time created and whether or not it has been completed.  
+
+```
+{
+  "completed": "false",  
+  "created": "November 6, 2025 at 11:34:32 AM UTC-5",  
+  "details": "Example details",  
+  "title": "example title",  
+  "user:" "example UID"
+}
+```
 ## Fields and Datatypes
 
 ### Users
